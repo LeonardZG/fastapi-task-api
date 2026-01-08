@@ -139,6 +139,6 @@ This project demonstrates:
 
 ## 📄 License
 
-MIT (or your choice)
+MIT 
 
 ---
